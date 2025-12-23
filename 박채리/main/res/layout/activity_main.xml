@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+
+    android:fitsSystemWindows="true"
+
+    tools:context=".MainActivity">
+
+    <TableLayout
+        android:id="@+id/sudoku_board_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_margin="8dp"
+        android:background="#888888"
+
+
+        app:layout_constraintTop_toTopOf="parent"
+
+        app:layout_constraintBottom_toTopOf="@+id/reset_button"
+
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+    </TableLayout>
+
+    <Button
+        android:id="@+id/reset_button"
+        android:layout_width="424dp"
+        android:layout_height="54dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="4dp"
+        android:text="RESET"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+    <TableLayout
+        android:id="@+id/number_pad"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF"
+        android:padding="16dp"
+        android:elevation="10dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:text="Input Number"
+            android:textSize="20sp"
+            android:gravity="center"
+            android:layout_marginBottom="10dp"/>
+
+        <TableRow>
+            <Button android:id="@+id/num1" android:text="1" />
+            <Button android:id="@+id/num2" android:text="2" />
+            <Button android:id="@+id/num3" android:text="3" />
+        </TableRow>
+        <TableRow>
+            <Button android:id="@+id/num4" android:text="4" />
+            <Button android:id="@+id/num5" android:text="5" />
+            <Button android:id="@+id/num6" android:text="6" />
+        </TableRow>
+        <TableRow>
+            <Button android:id="@+id/num7" android:text="7" />
+            <Button android:id="@+id/num8" android:text="8" />
+            <Button android:id="@+id/num9" android:text="9" />
+        </TableRow>
+        <TableRow>
+            <Button android:visibility="invisible"/> <Button android:id="@+id/cancel" android:text="CANCEL" android:textSize="12sp"/>
+            <Button android:id="@+id/del" android:text="DEL" />
+        </TableRow>
+
+    </TableLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
